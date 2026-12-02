@@ -457,3 +457,111 @@ Object.assign(Se7tiI18n.strings, {
     "dz": "Bla compte"
   }
 });
+
+Object.assign(Se7tiI18n.strings, {
+  "portalTitle": {
+    "fr": "Comment pouvons-nous vous aider ?",
+    "ar": "كيف يمكننا مساعدتك؟",
+    "dz": "Kifach n9dro n3awnok?"
+  },
+  "portalIntro": {
+    "fr": "Recherchez un sujet ou trouvez rapidement la rubrique dont vous avez besoin.",
+    "ar": "ابحث عن موضوع أو ادخل مباشرة إلى القسم الذي تحتاجه.",
+    "dz": "9lleb 3la mawdo3 wla sir nichan l9ism li bghiti."
+  },
+  "portalSearch": {
+    "fr": "Rechercher un symptôme ou une rubrique",
+    "ar": "ابحث عن عرض أو قسم",
+    "dz": "9lleb 3la 3arad wla 9ism"
+  },
+  "portalHint": {
+    "fr": "Recherche dans le navigateur, sans diagnostic ni enregistrement de vos recherches.",
+    "ar": "بحث داخل المتصفح دون تشخيص أو حفظ لعمليات البحث.",
+    "dz": "Lba7t f navigateur, bla tachkhis w bla tsjil."
+  },
+  "portalQuick": {
+    "fr": "Accès directs",
+    "ar": "روابط سريعة",
+    "dz": "Rawabit sra3"
+  },
+  "portalDoctor": {
+    "fr": "Trouver un médecin",
+    "ar": "البحث عن طبيب",
+    "dz": "9lleb 3la tbib"
+  },
+  "portalPharmacy": {
+    "fr": "Trouver une pharmacie",
+    "ar": "البحث عن صيدلية",
+    "dz": "9lleb 3la pharmacie"
+  },
+  "portalHospital": {
+    "fr": "Trouver un hôpital",
+    "ar": "البحث عن مستشفى",
+    "dz": "9lleb 3la sbitar"
+  },
+  "portalDuty": {
+    "fr": "Pharmacies de garde",
+    "ar": "صيدليات الحراسة",
+    "dz": "Pharmacies de garde"
+  },
+  "portalFind": {
+    "fr": "Trouver un professionnel au Maroc",
+    "ar": "البحث عن مختص صحي في المغرب",
+    "dz": "9lleb 3la mokhtass f lmaghrib"
+  },
+  "portalCity": {
+    "fr": "Votre ville (facultatif, nom de ville uniquement)",
+    "ar": "مدينتك (اختياري، اسم المدينة فقط)",
+    "dz": "Mdintek (ikhtiyari, smit mdina ghir)"
+  },
+  "portalMapNote": {
+    "fr": "Recherche externe sur Google Maps. Se7ti ne vérifie ni les établissements, ni les horaires, ni les gardes. Confirmez directement auprès du professionnel. Aucun rendez-vous n'est pris ici.",
+    "ar": "بحث خارجي عبر خرائط Google. صحتي لا يتحقق من المؤسسات أو أوقات العمل أو الحراسة. تأكد مباشرة مع المختص. لا يتم حجز موعد هنا.",
+    "dz": "Ba7t khariji f Google Maps. Se7ti ma kayverifich les établissements, horaires wla garde. T2ekked m3a l mokhtass. Ma kaynch rendez-vous hna."
+  },
+  "portalMapPrivacy": {
+    "fr": "Ne saisissez aucune adresse personnelle ou information médicale. La ville est transmise à Google uniquement à l'ouverture d'un lien externe.",
+    "ar": "لا تدخل عنواناً شخصياً أو معلومات طبية. تُرسل المدينة إلى Google فقط عند فتح الرابط الخارجي.",
+    "dz": "Matdkhelch adresse personnelle wla ma3lomat tbiya. Smit mdina katmchi l Google ghir ila 7elliti lien."
+  },
+  "portalExternal": {
+    "fr": "Recherche externe",
+    "ar": "بحث خارجي",
+    "dz": "Ba7t khariji"
+  },
+  "portalBrowse": {
+    "fr": "Voir tout le catalogue",
+    "ar": "عرض كل العناوين",
+    "dz": "Chouf catalogue kamel"
+  },
+  "portalTopic": {
+    "fr": "Sujet du catalogue · fiche détaillée non publiée",
+    "ar": "عنوان في القائمة · التفاصيل غير منشورة",
+    "dz": "Mawdo3 f catalogue · tafasil mazal"
+  },
+  "portalSection": {
+    "fr": "Rubrique du guide",
+    "ar": "قسم من الدليل",
+    "dz": "9ism f dalil"
+  },
+  "portalNoMatch": {
+    "fr": "Aucun résultat. Essayez un autre mot ou explorez les rubriques.",
+    "ar": "لا توجد نتائج. جرّب كلمة أخرى أو تصفح الأقسام.",
+    "dz": "Ma kayn ta natija. Jarrab kelma khra wla chouf l a9sam."
+  },
+  "portalClear": {
+    "fr": "Effacer",
+    "ar": "مسح",
+    "dz": "Mse7"
+  },
+  "portalAll": {
+    "fr": "Toutes les rubriques",
+    "ar": "كل الأقسام",
+    "dz": "Ga3 l a9sam"
+  },
+  "portalSearchResults": {
+    "fr": "Résultats de recherche",
+    "ar": "نتائج البحث",
+    "dz": "Nata2ij lba7t"
+  }
+});
