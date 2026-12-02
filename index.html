@@ -4,13 +4,14 @@
     <meta charset="UTF-8" />
     <meta name="viewport" content="width=device-width, initial-scale=1" />
     <title data-i18n="pageTitleHome">Se7ti.ma - Accueil</title>
+    <meta name="description" content="Se7ti — guide indépendant d’information santé au Maroc, en français, arabe et darija. Version bêta, sans diagnostic."><meta name="robots" content="noindex, nofollow"><meta name="theme-color" content="#12675b"><link rel="icon" type="image/svg+xml" href="favicon.svg">
     <link rel="stylesheet" href="css/style.css" />
   </head>
   <body>
     <a class="skip-link" href="#main-content" data-i18n="skipToContent">Aller au contenu</a>
     <header>
       <div class="navbar">
-        <div class="logo" data-i18n="siteName">Se7ti.ma</div>
+        <a class="logo" href="index.html" data-i18n="siteName">Se7ti.ma</a>
         <nav class="nav-links" aria-label="Navigation principale">
           <a href="index.html" data-i18n="navHome">Accueil</a>
           <a href="symptomes.html" data-i18n="navSymptoms">Symptômes</a>
@@ -18,11 +19,11 @@
           <a href="premiers-gestes.html" data-i18n="navFirstAid">Premiers gestes</a>
           <a href="urgences.html" data-i18n="navUrgences">Urgences</a>
           <a href="faq.html" data-i18n="navFaq">FAQ</a>
-        </nav>
+        <a href="sources.html" data-i18n="sources">Sources et confidentialité</a></nav>
         <div class="language-switcher">
           <label for="language-select" class="muted" data-i18n="languageLabel">Langue</label>
           <select id="language-select" aria-label="Sélecteur de langue">
-            <option value="dz">Darija</option>
+            <option value="dz">Darija (MA)</option>
             <option value="ar">العربية</option>
             <option value="fr">Français</option>
           </select>
@@ -30,7 +31,7 @@
       </div>
     </header>
 
-    <main id="main-content">
+    <main id="main-content"><p class="beta-note" data-i18n="beta">Version bêta · Informations générales, non validées par un médecin</p><div class="emergency-strip"><p data-i18n="emergencyBanner">Douleur thoracique inhabituelle, difficulté importante à respirer ou perte de connaissance : appelez les secours immédiatement.</p><div class="cta-group"><a class="button emergency" href="tel:141">SAMU · 141</a><a class="button secondary" href="tel:15">15</a></div><small data-i18n="emergencyFallback">Si le 141 ne répond pas, appelez le 15. N'attendez pas en cas de danger immédiat.</small></div><noscript><p class="warning">JavaScript désactivé : la recherche et les traductions sont indisponibles. En cas d’urgence au Maroc, appelez le 141 ou le 15.</p></noscript>
       <section class="hero reveal">
         <div>
           <h1 data-i18n="siteName">Se7ti.ma</h1>
@@ -44,9 +45,7 @@
             <a class="button secondary" href="urgences.html" data-i18n="ctaUrgences">Quand aller aux urgences</a>
           </div>
         </div>
-        <div class="alert" role="alert" data-i18n="emergencyBanner">
-          🚨 Douleur intense, essoufflement ou perte de conscience : appelez le 141.
-        </div>
+        
       </section>
 
       <section class="section reveal">
@@ -62,15 +61,14 @@
           Apprenez des gestes simples et sûrs. En cas de doute, contactez les urgences.
         </p>
       </section>
-    </main>
+    <section class="section"><div class="quick-grid"><a class="quick-card" href="symptomes.html" data-i18n="navSymptoms">Symptômes</a><a class="quick-card" href="orientation.html" data-i18n="navOrientation">Orientation</a><a class="quick-card" href="premiers-gestes.html" data-i18n="navFirstAid">Premiers gestes</a><a class="quick-card" href="urgences.html" data-i18n="navUrgences">Urgences</a><a class="quick-card" href="faq.html" data-i18n="navFaq">FAQ</a><a class="quick-card" href="sources.html" data-i18n="sources">Sources et confidentialité</a></div></section></main>
 
     <footer>
       <p data-i18n="footerNote">Note : ce contenu ne remplace pas un avis médical.</p>
-    </footer>
+    <a href="sources.html" data-i18n="sources">Sources et confidentialité</a></footer>
 
-    <script src="js/data.js"></script>
+    <script src="js/catalog.js"></script>
     <script src="js/i18n.js"></script>
-    <script src="js/se7ti-pro.js"></script>
     <script src="js/main.js"></script>
   </body>
 </html>

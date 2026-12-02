@@ -248,24 +248,109 @@ const Se7tiI18n = {
   ]
 };
 
-function detectLanguage() {
-  const stored = localStorage.getItem("se7ti-lang");
-  if (stored) return stored;
-  const navLang = navigator.language || "fr";
-  if (navLang.startsWith("ar")) return "ar";
-  if (navLang.startsWith("fr")) return "fr";
-  return "dz";
-}
 
-function setLanguage(lang) {
-  localStorage.setItem("se7ti-lang", lang);
-  document.documentElement.setAttribute("data-lang", lang);
-  document.documentElement.lang = lang === "dz" ? "fr" : lang;
-  document.documentElement.dir = lang === "ar" ? "rtl" : "ltr";
-}
-
-function t(key, lang) {
-  const value = Se7tiI18n.strings[key];
-  if (!value) return key;
-  return value[lang] || value.fr || key;
-}
+Object.assign(Se7tiI18n.strings, {
+  "beta": {
+    "fr": "Version bêta · Informations générales, non validées par un médecin",
+    "ar": "نسخة تجريبية · معلومات عامة لم يراجعها طبيب",
+    "dz": "Version beta · Ma3lomat 3ama mazal ma raja3hach tbib"
+  },
+  "betaNote": {
+    "fr": "Les fiches détaillées sont en cours de validation médicale. Ce catalogue ne mesure pas la gravité de vos symptômes.",
+    "ar": "التفاصيل قيد المراجعة الطبية. هذه القائمة لا تحدد خطورة الأعراض.",
+    "dz": "Tafasil mazal khas tbib yراجعha. Had lista ma kat9issch khotourat l a3rad."
+  },
+  "sources": {
+    "fr": "Sources et confidentialité",
+    "ar": "المصادر والخصوصية",
+    "dz": "Masadir w khososiya"
+  },
+  "noResults": {
+    "fr": "Aucun résultat. Essayez un autre mot ou consultez un professionnel de santé.",
+    "ar": "لا توجد نتائج. جرّب كلمة أخرى أو استشر مختصاً صحياً.",
+    "dz": "Ma kayn ta natija. Jarrab kelma khra wla chouf tbib."
+  },
+  "results": {
+    "fr": "Résultats",
+    "ar": "النتائج",
+    "dz": "Nata2ij"
+  },
+  "consult": {
+    "fr": "Préparer ma consultation",
+    "ar": "الاستعداد للاستشارة",
+    "dz": "Wjjed l consultation"
+  },
+  "consultText": {
+    "fr": "Notez pour votre médecin le début des symptômes, leur évolution, les médicaments pris et vos antécédents. Ne retardez jamais un appel aux secours pour remplir cette liste.",
+    "ar": "دوّن للطبيب بداية الأعراض وتطورها والأدوية والتاريخ المرضي. لا تؤخر الاتصال بالطوارئ من أجل هذه القائمة.",
+    "dz": "9yed l tbib imta bdat l a3rad, kifach tbeddlat, dwayat w swabe9 si7iya. Mat2kherch l secours bach t3mer had lista."
+  },
+  "sourceText": {
+    "fr": "Projet indépendant, sans affiliation officielle. Aucun diagnostic ni prescription. Les fiches détaillées ne sont pas publiées avant relecture médicale.",
+    "ar": "مشروع مستقل غير تابع لأي جهة رسمية. لا تشخيص ولا وصفات. التفاصيل غير منشورة قبل المراجعة الطبية.",
+    "dz": "Machrou3 mosta9il, machi rasmi. Bla tachkhis bla wasfa. Tafasil mazal khas lmoraja3a tbiya."
+  },
+  "privacy": {
+    "fr": "Confidentialité",
+    "ar": "الخصوصية",
+    "dz": "Khososiya"
+  },
+  "privacyText": {
+    "fr": "Le site ne demande ni compte ni données médicales. La recherche reste dans votre navigateur et seule la préférence de langue est enregistrée localement. L’hébergeur peut traiter des données techniques de connexion ; les sites externes ont leurs propres politiques.",
+    "ar": "لا يطلب الموقع حساباً أو بيانات طبية. البحث داخل متصفحك ولا يُحفظ محلياً إلا اختيار اللغة. قد يعالج المضيف بيانات الاتصال التقنية، وللمواقع الخارجية سياساتها.",
+    "dz": "Lmaw9i3 ma kaytlbch compte wla ma3lomat tbiya. Lba7t kayb9a f navigateur; ghir lougha kattsjjel. Lhost y9der y3alj ma3lomat technique; sites kharjiyin 3andhom siyasa dyalhom."
+  },
+  "officialSources": {
+    "fr": "Sources de référence (France et international : numéros locaux différents)",
+    "ar": "مصادر مرجعية (فرنسا ودولية: أرقام الطوارئ مختلفة)",
+    "dz": "Masadir (Fransa w dawliya: ar9am l urgence mkhtalfa)"
+  },
+  "aidLink": {
+    "fr": "Consulter les gestes de secours (Croix-Rouge française, en français)",
+    "ar": "إرشادات الإسعاف (الصليب الأحمر الفرنسي، بالفرنسية)",
+    "dz": "Chouf gestes de secours (Croix-Rouge, b français)"
+  },
+  "emergencyFallback": {
+    "fr": "Si le 141 ne répond pas, appelez le 15. N'attendez pas en cas de danger immédiat.",
+    "ar": "إذا لم يرد 141 اتصل بـ 15. لا تنتظر عند وجود خطر فوري.",
+    "dz": "Ila 141 ma jawbch, 3ayet l 15. Mattsennach ila kayn khatar."
+  },
+  "emergencyBanner": {
+    "fr": "Douleur thoracique inhabituelle, difficulté importante à respirer ou perte de connaissance : appelez les secours immédiatement.",
+    "ar": "ألم صدري غير معتاد أو صعوبة شديدة في التنفس أو فقدان الوعي: اتصل بالطوارئ فوراً.",
+    "dz": "Wja3 f ssder machi 3adi, di9a kbira f tnfis wla f9dan lwa3y: 3ayet l secours daba."
+  },
+  "faqA2": {
+    "fr": "Appelez le 141 ou le 15 en cas d'urgence médicale au Maroc. Suivez les consignes des secours.",
+    "ar": "اتصل بـ 141 أو 15 في حالة طوارئ طبية بالمغرب واتبع تعليمات المسعفين.",
+    "dz": "3ayet l 141 wla 15 f urgence tbiya f lmaghrib, tbe3 ta3limat secours."
+  },
+  "hotlineFire": {
+    "fr": "Protection civile",
+    "ar": "الوقاية المدنية",
+    "dz": "Lwi9aya lmadaniya"
+  },
+  "checklistItem1": {
+    "fr": "En dehors d'une urgence, un médecin généraliste ou un centre de santé peut vous orienter.",
+    "ar": "خارج حالات الطوارئ يمكن للطبيب العام أو المركز الصحي توجيهك.",
+    "dz": "Ila ma kaynach urgence, tbib 3am wla markaz s7i y9der ywjhek."
+  },
+  "checklistItem2": {
+    "fr": "Si vos symptômes sont nouveaux, s'aggravent ou vous inquiètent, contactez rapidement un professionnel.",
+    "ar": "إذا ظهرت أعراض جديدة أو ازدادت أو أقلقتك، اتصل سريعاً بمختص.",
+    "dz": "Ila l a3rad jdad, tzado wla 9el9ok, tssel b tbib b sr3a."
+  },
+  "homeFirstAidText": {
+    "fr": "Retrouvez des ressources de secourisme et les numéros d'urgence marocains.",
+    "ar": "اطلع على مصادر الإسعاف وأرقام الطوارئ المغربية.",
+    "dz": "Chouf masadir secours w ar9am dyal lmaghrib."
+  },
+  "aidIntro": {
+    "fr": "En cas d'urgence, appelez les secours et suivez leurs instructions. Les guides externes ne remplacent pas une formation.",
+    "ar": "عند الطوارئ اتصل بالإسعاف واتبع تعليماته. الأدلة الخارجية لا تعوض التدريب.",
+    "dz": "F urgence 3ayet l secours w tbe3 ta3limathom. Les guides ma kay3awdouch formation."
+  }
+});
+function detectLanguage(){try{const saved=localStorage.getItem("se7ti-lang");if(["fr","ar","dz"].includes(saved))return saved;}catch{}return (navigator.language||"fr").startsWith("ar")?"ar":"fr";}
+function setLanguage(lang){if(!["fr","ar","dz"].includes(lang))lang="fr";try{localStorage.setItem("se7ti-lang",lang)}catch{}document.documentElement.dataset.lang=lang;document.documentElement.lang=lang==="dz"?"ary-Latn":lang;document.documentElement.dir=lang==="ar"?"rtl":"ltr";}
+function t(key,lang){return Se7tiI18n.strings[key]?.[lang]||Se7tiI18n.strings[key]?.fr||key;}
