@@ -24,3 +24,12 @@ document.addEventListener("DOMContentLoaded",()=>{
  document.querySelector("#symptom-search")?.addEventListener("input",search);
  render();
 });
+
+/* Progressive enhancement: content never depends on motion or JavaScript to stay visible. */
+document.addEventListener("DOMContentLoaded",()=>{
+ if(!document.body.classList.contains("story-home")||!window.IntersectionObserver||window.matchMedia("(prefers-reduced-motion: reduce)").matches)return;
+ const observer=new IntersectionObserver(entries=>{
+   for(const entry of entries){if(entry.isIntersecting){entry.target.classList.add("is-in-view");observer.unobserve(entry.target);}}
+ },{threshold:0.15});
+ document.querySelectorAll(".story-motion").forEach(el=>observer.observe(el));
+});

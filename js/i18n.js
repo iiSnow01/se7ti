@@ -354,3 +354,106 @@ Object.assign(Se7tiI18n.strings, {
 function detectLanguage(){try{const saved=localStorage.getItem("se7ti-lang");if(["fr","ar","dz"].includes(saved))return saved;}catch{}return (navigator.language||"fr").startsWith("ar")?"ar":"fr";}
 function setLanguage(lang){if(!["fr","ar","dz"].includes(lang))lang="fr";try{localStorage.setItem("se7ti-lang",lang)}catch{}document.documentElement.dataset.lang=lang;document.documentElement.lang=lang==="dz"?"ary-Latn":lang;document.documentElement.dir=lang==="ar"?"rtl":"ltr";}
 function t(key,lang){return Se7tiI18n.strings[key]?.[lang]||Se7tiI18n.strings[key]?.fr||key;}
+
+Object.assign(Se7tiI18n.strings, {
+  "storyEyebrow": {
+    "fr": "La santé, dans nos langues.",
+    "ar": "الصحة بلغاتنا",
+    "dz": "Sse7a b loughat dyalna."
+  },
+  "storyTitle": {
+    "fr": "Votre santé mérite des mots simples.",
+    "ar": "صحتك تستحق كلمات واضحة.",
+    "dz": "Sse7tek katstahel klam wad7."
+  },
+  "storyIntro": {
+    "fr": "Un guide indépendant pour s’informer et préparer sa consultation, au Maroc.",
+    "ar": "دليل مستقل للمعلومات والاستعداد للاستشارة الطبية في المغرب.",
+    "dz": "Dalil mosta9il bach t3ref kter w twjjed l consultation f lmaghrib."
+  },
+  "storySearch": {
+    "fr": "Rechercher un symptôme",
+    "ar": "ابحث عن عرض",
+    "dz": "9lleb 3la 3arad"
+  },
+  "storyDiscover": {
+    "fr": "Découvrir Se7ti",
+    "ar": "اكتشف صحتي",
+    "dz": "Ktachef Se7ti"
+  },
+  "storyStep1": {
+    "fr": "01 / Découvrir",
+    "ar": "01 / اكتشف",
+    "dz": "01 / Ktachef"
+  },
+  "storyStep2": {
+    "fr": "02 / S'informer",
+    "ar": "02 / تعرّف",
+    "dz": "02 / T3ref"
+  },
+  "storyStep3": {
+    "fr": "03 / Agir",
+    "ar": "03 / استعد",
+    "dz": "03 / Wjjed"
+  },
+  "storyDevTitle": {
+    "fr": "Des questions. Des ressources.",
+    "ar": "أسئلة ومصادر للمعلومات.",
+    "dz": "As2ila. Masadir."
+  },
+  "storyDevIntro": {
+    "fr": "Explorez les rubriques du guide, à votre rythme et dans votre langue.",
+    "ar": "تصفح أقسام الدليل على مهلك وبلغتك.",
+    "dz": "Tseffe7 l a9sam b ra7tek w b loughtek."
+  },
+  "storySymDesc": {
+    "fr": "Parcourir les titres du catalogue. Les fiches détaillées attendent une validation médicale.",
+    "ar": "تصفح عناوين الأعراض. التفاصيل تنتظر المراجعة الطبية.",
+    "dz": "Chouf 3anawin l a3rad. Tafasil mazal khas lmoraja3a tbiya."
+  },
+  "storyOrientDesc": {
+    "fr": "Retrouver les informations pour préparer un échange avec un professionnel de santé.",
+    "ar": "اطلع على معلومات للاستعداد للتحدث مع مختص صحي.",
+    "dz": "Chouf lma3lomat bach twjjed l hdra m3a tbib."
+  },
+  "storyAidDesc": {
+    "fr": "Accéder aux ressources de secourisme et aux numéros utiles.",
+    "ar": "اطلع على مصادر الإسعافات الأولية والأرقام المفيدة.",
+    "dz": "Chouf masadir l is3afat w ar9am mofida."
+  },
+  "storyEndTitle": {
+    "fr": "Préparez votre prochaine consultation.",
+    "ar": "استعد لاستشارتك الطبية المقبلة.",
+    "dz": "Wjjed l consultation jaya."
+  },
+  "storyEndText": {
+    "fr": "Retrouvez les ressources du guide. Se7ti ne pose pas de diagnostic et ne remplace pas un professionnel de santé.",
+    "ar": "اطلع على مصادر الدليل. صحتي لا يقدم تشخيصاً ولا يعوض المختص الصحي.",
+    "dz": "Chouf masadir d dalil. Se7ti ma kaydirch tachkhis w ma kay3ewdch tbib."
+  },
+  "storySources": {
+    "fr": "Consulter les sources",
+    "ar": "اطلع على المصادر",
+    "dz": "Chouf lmasadir"
+  },
+  "storyEmergency": {
+    "fr": "Urgences",
+    "ar": "الطوارئ",
+    "dz": "Urgences"
+  },
+  "storyLanguage": {
+    "fr": "Français · العربية · Darija",
+    "ar": "العربية · Darija · Français",
+    "dz": "Darija · العربية · Français"
+  },
+  "storyBeta": {
+    "fr": "Bêta · Informations générales",
+    "ar": "نسخة تجريبية · معلومات عامة",
+    "dz": "Beta · Ma3lomat 3ama"
+  },
+  "storyNoAccount": {
+    "fr": "Sans création de compte",
+    "ar": "دون إنشاء حساب",
+    "dz": "Bla compte"
+  }
+});
